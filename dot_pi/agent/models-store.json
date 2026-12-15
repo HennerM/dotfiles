@@ -696,16 +696,7 @@
           "input": 3,
           "output": 15,
           "cacheRead": 0.3,
-          "cacheWrite": 3.75,
-          "tiers": [
-            {
-              "inputTokensAbove": 200000,
-              "input": 6,
-              "output": 22.5,
-              "cacheRead": 0.6,
-              "cacheWrite": 7.5
-            }
-          ]
+          "cacheWrite": 3.75
         },
         "contextWindow": 1000000,
         "maxTokens": 64000,
@@ -874,9 +865,54 @@
           "image"
         ],
         "cost": {
-          "input": 0.036,
-          "output": 0.5,
-          "cacheRead": 0.01,
+          "input": 0.018,
+          "output": 0.3,
+          "cacheRead": 0.0045,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "~deepseek/deepseek-flash-latest:tee",
+        "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cacheRead": 0.006,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -918,9 +954,9 @@
           "text"
         ],
         "cost": {
-          "input": 0.0999,
-          "output": 5,
-          "cacheRead": 0.0999,
+          "input": 0.55,
+          "output": 2,
+          "cacheRead": 0.3,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -952,8 +988,8 @@
           "text"
         ],
         "cost": {
-          "input": 0.047,
-          "output": 0.3,
+          "input": 0.0458,
+          "output": 0.27,
           "cacheRead": 0.035,
           "cacheWrite": 0
         },
@@ -964,6 +1000,51 @@
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true,
           "requiresReasoningContentOnAssistantMessages": true
+        }
+      },
+      {
+        "type": "chat",
+        "id": "~google/gemini-carbon-latest",
+        "name": "Google: Gemini Carbon Latest",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": null,
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
         }
       },
       {
@@ -1013,6 +1094,96 @@
       },
       {
         "type": "chat",
+        "id": "~google/gemini-hydrogen-latest",
+        "name": "Google: Gemini Hydrogen Latest",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075,
+          "cacheWrite": 0.083333
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "~google/gemini-neon-latest",
+        "name": "Google: Gemini Neon Latest",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cacheRead": 0.15,
+          "cacheWrite": 0.083333
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "~google/gemini-pro-latest",
         "name": "Google: Gemini Pro Latest",
         "api": "openai-completions",
@@ -1033,10 +1204,10 @@
           "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1,
-          "cacheWrite": 0.1875
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
         },
         "contextWindow": 1048576,
         "maxTokens": 943718,
@@ -1078,13 +1249,58 @@
           "image"
         ],
         "cost": {
-          "input": 0.1824,
-          "output": 11.0055,
-          "cacheRead": 0.18,
+          "input": 0.192,
+          "output": 15.9,
+          "cacheRead": 0.182,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
         "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "~moonshotai/kimi-pro-latest",
+        "name": "MoonshotAI: Kimi Pro Latest",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.21,
+          "output": 8.1,
+          "cacheRead": 0.18,
+          "cacheWrite": 0
+        },
+        "contextWindow": 770000,
+        "maxTokens": 693000,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -1364,38 +1580,30 @@
       },
       {
         "type": "chat",
-        "id": "~unbiased/pareto-latest",
-        "name": "Pareto Latest",
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
-        "reasoning": false,
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null
+        },
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "cost": {
-          "input": 0.8,
-          "output": 3.2,
-          "cacheRead": 0.03,
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
           "cacheWrite": 0
         },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "contextWindow": 262144,
+        "maxTokens": 235929,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
         }
       },
       {
@@ -1474,13 +1682,58 @@
           "image"
         ],
         "cost": {
-          "input": 0.0356,
-          "output": 0.0815,
-          "cacheRead": 0.03,
+          "input": 0.042,
+          "output": 0.184,
+          "cacheRead": 0.041,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "~z-ai/glm-flash-latest:tee",
+        "name": "Z.ai: GLM Flash Latest (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.08,
+          "output": 0.5,
+          "cacheRead": 0.012,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -1515,12 +1768,13 @@
           "max": "max"
         },
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "cost": {
-          "input": 0.0699,
-          "output": 1.4,
-          "cacheRead": 0.0689,
+          "input": 1.2,
+          "output": 4,
+          "cacheRead": 0.22,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -1529,6 +1783,16 @@
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
         }
       },
       {
@@ -1685,6 +1949,62 @@
       },
       {
         "type": "chat",
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null
+        },
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0.6375,
+          "output": 1.9875,
+          "cacheRead": 0.021356,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 131072,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
+        "id": "amazon/ergo-1.0:tee",
+        "name": "Amazon Ergo (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null
+        },
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0.6375,
+          "output": 1.9875,
+          "cacheRead": 0.021356,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 131072,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
         "id": "amazon/nova-2-lite-v1",
         "name": "Amazon: Nova 2 Lite",
         "api": "openai-completions",
@@ -1696,8 +2016,8 @@
           "image"
         ],
         "cost": {
-          "input": 0.3,
-          "output": 2.5,
+          "input": 0.33,
+          "output": 2.75,
           "cacheRead": 0,
           "cacheWrite": 0
         },
@@ -1778,42 +2098,6 @@
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "amazon/nova-premier-v1",
-        "name": "Amazon: Nova Premier 1.0",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 2.5,
-          "output": 12.5,
-          "cacheRead": 0.625,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1000000,
-        "maxTokens": 32000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
         }
       },
       {
@@ -2139,17 +2423,17 @@
       },
       {
         "type": "chat",
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "id": "baidu/ernie-5.5-flash-preview",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
         "reasoning": true,
         "thinkingLevelMap": {
-          "off": null,
+          "off": "none",
           "minimal": null,
-          "low": null,
-          "medium": null,
+          "low": "low",
+          "medium": "medium",
           "high": "high",
           "xhigh": null,
           "max": null
@@ -2158,9 +2442,9 @@
           "text"
         ],
         "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
+          "input": 0.28,
+          "output": 1.13,
+          "cacheRead": 0.028,
           "cacheWrite": 0
         },
         "contextWindow": 1024000,
@@ -2684,13 +2968,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.05,
-          "output": 0.45,
-          "cacheRead": 0.05,
+          "input": 0.07,
+          "output": 0.14,
+          "cacheRead": 0.014,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 943718,
+        "maxTokens": 131072,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -2719,8 +3003,8 @@
           "text"
         ],
         "cost": {
-          "input": 0.047,
-          "output": 0.3,
+          "input": 0.0458,
+          "output": 0.27,
           "cacheRead": 0.035,
           "cacheWrite": 0
         },
@@ -2836,7 +3120,7 @@
         ],
         "cost": {
           "input": 0.888188,
-          "output": 1.5082,
+          "output": 1.5075,
           "cacheRead": 0.2,
           "cacheWrite": 0
         },
@@ -2870,9 +3154,9 @@
           "text"
         ],
         "cost": {
-          "input": 0.0999,
-          "output": 5,
-          "cacheRead": 0.0999,
+          "input": 0.55,
+          "output": 2,
+          "cacheRead": 0.3,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -2906,8 +3190,8 @@
           "image"
         ],
         "cost": {
-          "input": 0.051,
-          "output": 0.567,
+          "input": 0.05,
+          "output": 0.48,
           "cacheRead": 0.018,
           "cacheWrite": 0
         },
@@ -3001,6 +3285,52 @@
           "input": 0.035,
           "output": 0.149,
           "cacheRead": 0.0029,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true,
+          "requiresReasoningContentOnAssistantMessages": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cacheRead": 0.006,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -3151,42 +3481,6 @@
       },
       {
         "type": "chat",
-        "id": "google/gemini-2.5-flash",
-        "name": "Google: Gemini 2.5 Flash",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.3,
-          "output": 2.5,
-          "cacheRead": 0.03,
-          "cacheWrite": 0.083333
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 65535,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
         "id": "google/gemini-2.5-flash-lite",
         "name": "Google: Gemini 2.5 Flash Lite",
         "api": "openai-completions",
@@ -3205,54 +3499,6 @@
         },
         "contextWindow": 1048576,
         "maxTokens": 65535,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "google/gemini-2.5-pro",
-        "name": "Google: Gemini 2.5 Pro",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cacheRead": 0.125,
-          "cacheWrite": 0.375,
-          "tiers": [
-            {
-              "inputTokensAbove": 200000,
-              "input": 2.5,
-              "output": 15,
-              "cacheRead": 0.25,
-              "cacheWrite": 0.375
-            }
-          ]
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -4215,10 +4461,10 @@
           "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1,
-          "cacheWrite": 0.1875
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
         },
         "contextWindow": 1048576,
         "maxTokens": 943718,
@@ -4260,13 +4506,13 @@
           "image"
         ],
         "cost": {
-          "input": 1,
-          "output": 5,
-          "cacheRead": 0.05,
-          "cacheWrite": 0.1875
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1,
+          "cacheWrite": 0.375
         },
         "contextWindow": 1048576,
-        "maxTokens": 943718,
+        "maxTokens": 32768,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -4305,10 +4551,10 @@
           "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1,
-          "cacheWrite": 0.1875
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 0.375
         },
         "contextWindow": 1048576,
         "maxTokens": 943718,
@@ -4350,10 +4596,10 @@
           "image"
         ],
         "cost": {
-          "input": 1,
-          "output": 5,
-          "cacheRead": 0.05,
-          "cacheWrite": 0.1875
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1,
+          "cacheWrite": 0.375
         },
         "contextWindow": 1048576,
         "maxTokens": 943718,
@@ -4600,6 +4846,96 @@
       },
       {
         "type": "chat",
+        "id": "google/gemini-nano-banana-2.1:batch",
+        "name": "Google: Nano Banana 2.1 (batch)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": "minimal",
+          "low": null,
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
+          "cacheWrite": 0
+        },
+        "contextWindow": 65536,
+        "maxTokens": 58982,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "google/gemini-nano-banana-3",
+        "name": "Google: Nano Banana 3",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": "minimal",
+          "low": null,
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 131072,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "google/gemma-3-12b-it",
         "name": "Google: Gemma 3 12B",
         "api": "openai-completions",
@@ -4683,13 +5019,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.05,
-          "output": 0.19,
-          "cacheRead": 0.0125,
+          "input": 0.032,
+          "output": 0.117,
+          "cacheRead": 0.00864,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 235929,
+        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -4744,6 +5080,42 @@
       },
       {
         "type": "chat",
+        "id": "google/gemma-4-26b-a4b-it:tee",
+        "name": "Google: Gemma 4 26B A4B  (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.032,
+          "output": 0.117,
+          "cacheRead": 0.00864,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "api": "openai-completions",
@@ -4755,13 +5127,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.1,
-          "output": 0.34,
-          "cacheRead": 0.1,
+          "input": 0.096,
+          "output": 0.296,
+          "cacheRead": 0.05664,
           "cacheWrite": 0
         },
-        "contextWindow": 262144,
-        "maxTokens": 235929,
+        "contextWindow": 131072,
+        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -4798,6 +5170,42 @@
         },
         "contextWindow": 262144,
         "maxTokens": 32768,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "google/gemma-4-31b-it:tee",
+        "name": "Google: Gemma 4 31B (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.096,
+          "output": 0.296,
+          "cacheRead": 0.05664,
+          "cacheWrite": 0
+        },
+        "contextWindow": 131072,
+        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -4911,31 +5319,6 @@
       },
       {
         "type": "chat",
-        "id": "inclusionai/ling-3.0-tiny",
-        "name": "inclusionAI: Ling 3.0 Tiny",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.015,
-          "output": 0.045,
-          "cacheRead": 0.003,
-          "cacheWrite": 0
-        },
-        "contextWindow": 262144,
-        "maxTokens": 250000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
         "id": "inclusionai/ling-3.1-flash",
         "name": "inclusionAI: Ling 3.1 Flash",
         "api": "openai-completions",
@@ -4961,8 +5344,8 @@
       },
       {
         "type": "chat",
-        "id": "inclusionai/ling-3.2-flash:free",
-        "name": "inclusionAI: Ling 3.2 Flash (free)",
+        "id": "inclusionai/ling-3.2-air",
+        "name": "inclusionAI: Ling 3.2 Air",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -4972,13 +5355,85 @@
           "image"
         ],
         "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
+          "input": 0.5,
+          "output": 1,
+          "cacheRead": 0.05,
           "cacheWrite": 0
         },
-        "contextWindow": 1048576,
-        "maxTokens": 262144,
+        "contextWindow": 262144,
+        "maxTokens": 32768,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "inclusionai/ling-3.2-flash",
+        "name": "inclusionAI: Ling 3.2 Flash",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.3,
+          "output": 0.9,
+          "cacheRead": 0.06,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 235929,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "inclusionai/lingsante-3.1-air-vl",
+        "name": "inclusionAI: LingSante 3.1 Air VL",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.12,
+          "output": 0.36,
+          "cacheRead": 0.024,
+          "cacheWrite": 0
+        },
+        "contextWindow": 131072,
+        "maxTokens": 32768,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -5298,6 +5753,51 @@
       },
       {
         "type": "chat",
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": "minimal",
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 524288,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "meta/muse-glimmer-30b",
         "name": "Meta: Muse Glimmer 30B",
         "api": "openai-completions",
@@ -5318,9 +5818,9 @@
           "image"
         ],
         "cost": {
-          "input": 0.3,
-          "output": 1.2,
-          "cacheRead": 0.04,
+          "input": 0.13,
+          "output": 0.9,
+          "cacheRead": 0.02,
           "cacheWrite": 0
         },
         "contextWindow": 131072,
@@ -5761,13 +6261,58 @@
           "image"
         ],
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.09,
+          "output": 0.45,
           "cacheRead": 0.0075,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax: MiniMax M4",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.8,
+          "output": 3.1,
+          "cacheRead": 0.05,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1000000,
+        "maxTokens": 524288,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -5811,8 +6356,8 @@
       },
       {
         "type": "chat",
-        "id": "mistralai/devstral-2512",
-        "name": "Mistral: Devstral 2 2512",
+        "id": "mistralai/codestral-2508:batch",
+        "name": "Mistral: Codestral 2508 (batch)",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -5821,13 +6366,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.4,
-          "output": 2,
-          "cacheRead": 0.04,
+          "input": 0.15,
+          "output": 0.45,
+          "cacheRead": 0.015,
           "cacheWrite": 0
         },
-        "contextWindow": 262144,
-        "maxTokens": 209715,
+        "contextWindow": 256000,
+        "maxTokens": 204800,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -5944,52 +6489,38 @@
       },
       {
         "type": "chat",
-        "id": "mistralai/mistral-large",
-        "name": "Mistral Large",
+        "id": "mistralai/ministral-8b-2512:batch",
+        "name": "Mistral: Ministral 3 8B 2512 (batch)",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
         "reasoning": false,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 6,
-          "cacheRead": 0.2,
+          "input": 0.075,
+          "output": 0.075,
+          "cacheRead": 0.0075,
           "cacheWrite": 0
         },
-        "contextWindow": 128000,
-        "maxTokens": 102400,
+        "contextWindow": 262144,
+        "maxTokens": 209715,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "mistralai/mistral-large-2407",
-        "name": "Mistral Large 2407",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 2,
-          "output": 6,
-          "cacheRead": 0.2,
-          "cacheWrite": 0
         },
-        "contextWindow": 131072,
-        "maxTokens": 104857,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
         }
       },
       {
@@ -6007,7 +6538,43 @@
         "cost": {
           "input": 0.5,
           "output": 1.5,
-          "cacheRead": 0.05,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 209715,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "mistralai/mistral-large-2512:batch",
+        "name": "Mistral: Mistral Large 3 2512 (batch)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.25,
+          "output": 0.75,
+          "cacheRead": 0.025,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
@@ -6175,38 +6742,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.01656,
-          "output": 0.0216,
-          "cacheRead": 0.0108,
+          "input": 0.023,
+          "output": 0.03,
+          "cacheRead": 0.015,
           "cacheWrite": 0
         },
-        "contextWindow": 128000,
-        "maxTokens": 102400,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "mistralai/mistral-saba",
-        "name": "Mistral: Saba",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.2,
-          "output": 0.6,
-          "cacheRead": 0.02,
-          "cacheWrite": 0
-        },
-        "contextWindow": 32768,
-        "maxTokens": 26214,
+        "contextWindow": 131072,
+        "maxTokens": 128000,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -6238,6 +6780,51 @@
           "input": 0.15,
           "output": 0.6,
           "cacheRead": 0.015,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 209715,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "mistralai/mistral-small-2603:batch",
+        "name": "Mistral: Mistral Small 4 (batch)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": null,
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.075,
+          "output": 0.3,
+          "cacheRead": 0.0075,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
@@ -6312,7 +6899,7 @@
           "cacheRead": 0,
           "cacheWrite": 0
         },
-        "contextWindow": 256000,
+        "contextWindow": 128000,
         "maxTokens": 16384,
         "compat": {
           "thinkingFormat": "openrouter",
@@ -6328,31 +6915,6 @@
               "jpegQuality": 80
             }
           }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "mistralai/mixtral-8x22b-instruct",
-        "name": "Mistral: Mixtral 8x22B Instruct",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 2,
-          "output": 6,
-          "cacheRead": 0.2,
-          "cacheWrite": 0
-        },
-        "contextWindow": 65536,
-        "maxTokens": 52428,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
         }
       },
       {
@@ -6429,13 +6991,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.39,
-          "output": 1.8,
-          "cacheRead": 0.039,
+          "input": 0.57,
+          "output": 2.4,
+          "cacheRead": 0.114,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 65535,
+        "maxTokens": 235929,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -6514,9 +7076,9 @@
           "image"
         ],
         "cost": {
-          "input": 0.1824,
-          "output": 11.0055,
-          "cacheRead": 0.18,
+          "input": 0.192,
+          "output": 15.9,
+          "cacheRead": 0.182,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -6604,13 +7166,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.2403,
-          "output": 8.4023,
-          "cacheRead": 0.2,
+          "input": 0.21,
+          "output": 8.1,
+          "cacheRead": 0.18,
           "cacheWrite": 0
         },
-        "contextWindow": 1048576,
-        "maxTokens": 943718,
+        "contextWindow": 770000,
+        "maxTokens": 693000,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -6695,96 +7257,6 @@
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "nex-agi/nex-n2.5-pro",
-        "name": "Nex AGI: Nex-N2.5-Pro",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": "none",
-          "minimal": null,
-          "low": null,
-          "medium": "medium",
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.075,
-          "output": 0.25,
-          "cacheRead": 0.015,
-          "cacheWrite": 0
-        },
-        "contextWindow": 262144,
-        "maxTokens": 235929,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "nex-agi/nex-n2.6",
-        "name": "Nex AGI: Nex-N2.6",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null,
-          "minimal": null,
-          "low": null,
-          "medium": "medium",
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.12,
-          "output": 0.4,
-          "cacheRead": 0.024,
-          "cacheWrite": 0
-        },
-        "contextWindow": 262144,
-        "maxTokens": 235929,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
         }
       },
       {
@@ -7070,81 +7542,6 @@
               "jpegQuality": 80
             }
           }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/gpt-3.5-turbo-0613",
-        "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 1,
-          "output": 2,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 4095,
-        "maxTokens": 3685,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/gpt-3.5-turbo-16k",
-        "name": "OpenAI: GPT-3.5 Turbo 16k",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 3,
-          "output": 4,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 16385,
-        "maxTokens": 4096,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/gpt-4",
-        "name": "OpenAI: GPT-4",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 30,
-          "output": 60,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 8191,
-        "maxTokens": 4096,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
         }
       },
       {
@@ -7590,96 +7987,6 @@
         },
         "contextWindow": 400000,
         "maxTokens": 360000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/gpt-5-nano:batch",
-        "name": "OpenAI: GPT-5 Nano (batch)",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null,
-          "minimal": "minimal",
-          "low": "low",
-          "medium": "medium",
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.025,
-          "output": 0.2,
-          "cacheRead": 0.0025,
-          "cacheWrite": 0
-        },
-        "contextWindow": 400000,
-        "maxTokens": 128000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/gpt-5-pro",
-        "name": "OpenAI: GPT-5 Pro",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null,
-          "minimal": null,
-          "low": null,
-          "medium": null,
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 15,
-          "output": 120,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 400000,
-        "maxTokens": 128000,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -8500,14 +8807,14 @@
           "input": 0.1,
           "output": 0.6,
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "tiers": [
             {
               "inputTokensAbove": 272000,
               "input": 0.2,
               "output": 0.9,
               "cacheRead": 0.02,
-              "cacheWrite": 0
+              "cacheWrite": 0.25
             }
           ]
         },
@@ -8554,14 +8861,14 @@
           "input": 0.1,
           "output": 0.6,
           "cacheRead": 0.01,
-          "cacheWrite": 0,
+          "cacheWrite": 0.125,
           "tiers": [
             {
               "inputTokensAbove": 272000,
               "input": 0.2,
               "output": 0.9,
               "cacheRead": 0.02,
-              "cacheWrite": 0
+              "cacheWrite": 0.25
             }
           ]
         },
@@ -8605,17 +8912,17 @@
           "image"
         ],
         "cost": {
-          "input": 4,
-          "output": 20,
-          "cacheRead": 0.4,
-          "cacheWrite": 5,
+          "input": 5,
+          "output": 30,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25,
           "tiers": [
             {
               "inputTokensAbove": 272000,
-              "input": 8,
-              "output": 30,
-              "cacheRead": 0.8,
-              "cacheWrite": 10
+              "input": 10,
+              "output": 45,
+              "cacheRead": 1,
+              "cacheWrite": 12.5
             }
           ]
         },
@@ -8660,17 +8967,17 @@
           "image"
         ],
         "cost": {
-          "input": 4,
-          "output": 20,
-          "cacheRead": 0.4,
-          "cacheWrite": 5,
+          "input": 5,
+          "output": 30,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25,
           "tiers": [
             {
               "inputTokensAbove": 272000,
-              "input": 8,
-              "output": 30,
-              "cacheRead": 0.8,
-              "cacheWrite": 10
+              "input": 10,
+              "output": 45,
+              "cacheRead": 1,
+              "cacheWrite": 12.5
             }
           ]
         },
@@ -8714,17 +9021,17 @@
           "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.2,
-          "cacheWrite": 2.5,
+          "input": 2.5,
+          "output": 15,
+          "cacheRead": 0.25,
+          "cacheWrite": 3.125,
           "tiers": [
             {
               "inputTokensAbove": 272000,
-              "input": 4,
-              "output": 15,
-              "cacheRead": 0.4,
-              "cacheWrite": 5
+              "input": 5,
+              "output": 22.5,
+              "cacheRead": 0.5,
+              "cacheWrite": 6.25
             }
           ]
         },
@@ -8768,17 +9075,17 @@
           "image"
         ],
         "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.2,
-          "cacheWrite": 2.5,
+          "input": 2.5,
+          "output": 15,
+          "cacheRead": 0.25,
+          "cacheWrite": 3.125,
           "tiers": [
             {
               "inputTokensAbove": 272000,
-              "input": 4,
-              "output": 15,
-              "cacheRead": 0.4,
-              "cacheWrite": 5
+              "input": 5,
+              "output": 22.5,
+              "cacheRead": 0.5,
+              "cacheWrite": 6.25
             }
           ]
         },
@@ -8934,14 +9241,14 @@
           "input": 1,
           "output": 6,
           "cacheRead": 0.1,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "tiers": [
             {
               "inputTokensAbove": 272000,
               "input": 2,
               "output": 9,
               "cacheRead": 0.2,
-              "cacheWrite": 0
+              "cacheWrite": 2.5
             }
           ]
         },
@@ -8988,14 +9295,14 @@
           "input": 1,
           "output": 6,
           "cacheRead": 0.1,
-          "cacheWrite": 0,
+          "cacheWrite": 1.25,
           "tiers": [
             {
               "inputTokensAbove": 272000,
               "input": 2,
               "output": 9,
               "cacheRead": 0.2,
-              "cacheWrite": 0
+              "cacheWrite": 2.5
             }
           ]
         },
@@ -10538,6 +10845,115 @@
       },
       {
         "type": "chat",
+        "id": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cacheRead": 0.4,
+          "cacheWrite": 10,
+          "tiers": [
+            {
+              "inputTokensAbove": 272000,
+              "input": 16,
+              "output": 60,
+              "cacheRead": 0.8,
+              "cacheWrite": 20
+            }
+          ]
+        },
+        "contextWindow": 1050000,
+        "maxTokens": 128000,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true,
+          "supportsMidConvoSystemMessages": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "openai/gpt-6.3-astra:batch",
+        "name": "OpenAI: GPT-6.3 Astra (batch)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 5,
+          "tiers": [
+            {
+              "inputTokensAbove": 272000,
+              "input": 8,
+              "output": 30,
+              "cacheRead": 0.4,
+              "cacheWrite": 10
+            }
+          ]
+        },
+        "contextWindow": 1050000,
+        "maxTokens": 128000,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "openai/gpt-audio",
         "name": "OpenAI: GPT Audio",
         "api": "openai-completions",
@@ -10788,84 +11204,6 @@
       },
       {
         "type": "chat",
-        "id": "openai/o3",
-        "name": "OpenAI: o3",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cacheRead": 0.5,
-          "cacheWrite": 0
-        },
-        "contextWindow": 200000,
-        "maxTokens": 100000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "openai/o3-pro",
-        "name": "OpenAI: o3 Pro",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 20,
-          "output": 80,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 200000,
-        "maxTokens": 100000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
         "id": "openrouter/auto",
         "name": "Auto Router",
         "api": "openai-completions",
@@ -10883,7 +11221,7 @@
           "cacheWrite": 0
         },
         "contextWindow": 2000000,
-        "maxTokens": 4096,
+        "maxTokens": 128000,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -11086,52 +11424,7 @@
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1 (free)",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": "none",
-          "minimal": "minimal",
-          "low": "low",
-          "medium": "medium",
-          "high": "high",
-          "xhigh": "xhigh",
-          "max": "max"
-        },
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -11345,13 +11638,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.1,
-          "output": 0.22,
+          "input": 0.12,
+          "output": 0.24,
           "cacheRead": 0,
           "cacheWrite": 0
         },
         "contextWindow": 40960,
-        "maxTokens": 36864,
+        "maxTokens": 16384,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -11376,34 +11669,6 @@
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 16384,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "qwen/qwen3-235b-a22b-thinking-2507",
-        "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": null
-        },
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 128000,
         "maxTokens": 16384,
         "compat": {
           "thinkingFormat": "openrouter",
@@ -11754,7 +12019,7 @@
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 235929,
+        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -11784,13 +12049,49 @@
           "image"
         ],
         "cost": {
-          "input": 0.195,
-          "output": 1.56,
-          "cacheRead": 0,
+          "input": 0.18,
+          "output": 1.5,
+          "cacheRead": 0.045,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 65536,
+        "maxTokens": 235929,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "qwen/qwen3.5-27b:tee",
+        "name": "Qwen: Qwen3.5-27B (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.18,
+          "output": 1.5,
+          "cacheRead": 0.045,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 235929,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -11892,13 +12193,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.08,
-          "output": 0.13,
-          "cacheRead": 0.04,
+          "input": 0.075,
+          "output": 0.111,
+          "cacheRead": 0.068,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
-        "maxTokens": 65536,
+        "maxTokens": 40960,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -12054,9 +12355,45 @@
           "image"
         ],
         "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cacheRead": 0.025,
+          "input": 0.249,
+          "output": 2.43,
+          "cacheRead": 0.09462,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "qwen/qwen3.6-27b:tee",
+        "name": "Qwen: Qwen3.6 27B (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.249,
+          "output": 2.43,
+          "cacheRead": 0.09462,
           "cacheWrite": 0
         },
         "contextWindow": 262144,
@@ -12487,6 +12824,51 @@
       },
       {
         "type": "chat",
+        "id": "qwen/qwen3.8-27b:tee",
+        "name": "Qwen: Qwen3.8 27B (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": null,
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.06,
+          "output": 1.25,
+          "cacheRead": 0.01632,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
         "api": "openai-completions",
@@ -12501,7 +12883,7 @@
           "input": 0.15,
           "output": 0.47,
           "cacheRead": 0.016,
-          "cacheWrite": 0
+          "cacheWrite": 0.2
         },
         "contextWindow": 1000000,
         "maxTokens": 131072,
@@ -12546,7 +12928,7 @@
           "input": 2,
           "output": 6,
           "cacheRead": 0.25,
-          "cacheWrite": 0
+          "cacheWrite": 2.5
         },
         "contextWindow": 1000000,
         "maxTokens": 131072,
@@ -12694,6 +13076,96 @@
       },
       {
         "type": "chat",
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen: Qwen4 35B A3B",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.024,
+          "output": 0.144,
+          "cacheRead": 0.0012,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "qwen/qwen4-35b-a3b:tee",
+        "name": "Qwen: Qwen4 35B A3B (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.029,
+          "output": 0.175,
+          "cacheRead": 0.00145,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "qwen/qwen4-max",
         "name": "Qwen: Qwen4 Max",
         "api": "openai-completions",
@@ -12739,8 +13211,53 @@
       },
       {
         "type": "chat",
-        "id": "recursive/flint-v1.0:free",
-        "name": "Recursive: Flint (free)",
+        "id": "radixark/daisyrose-27b",
+        "name": "RadixArk: DaisyRose 27B",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": null,
+          "low": "low",
+          "medium": "medium",
+          "high": null,
+          "xhigh": "xhigh",
+          "max": null
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.15,
+          "output": 1.875,
+          "cacheRead": 0.0375,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 235929,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -12854,31 +13371,6 @@
         },
         "contextWindow": 256000,
         "maxTokens": 128000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "ricursiveai/ripple-65b-preview",
-        "name": "Ricursive: Ripple 65B Preview",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.1,
-          "output": 0.3,
-          "cacheRead": 0.025,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -13040,6 +13532,31 @@
       },
       {
         "type": "chat",
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": false,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1000000,
+        "maxTokens": 900000,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
         "id": "stepfun/step-3.7-flash",
         "name": "StepFun: Step 3.7 Flash",
         "api": "openai-completions",
@@ -13085,8 +13602,8 @@
       },
       {
         "type": "chat",
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -13097,8 +13614,8 @@
           "low": "low",
           "medium": "medium",
           "high": "high",
-          "xhigh": null,
-          "max": null
+          "xhigh": "xhigh",
+          "max": "max"
         },
         "input": [
           "text",
@@ -13110,8 +13627,8 @@
           "cacheRead": 0.1,
           "cacheWrite": 0
         },
-        "contextWindow": 262144,
-        "maxTokens": 32768,
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -13126,40 +13643,6 @@
               "jpegQuality": 80
             }
           }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": "none",
-          "minimal": null,
-          "low": "low",
-          "medium": null,
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.132,
-          "output": 0.528,
-          "cacheRead": 0.033,
-          "cacheWrite": 0
-        },
-        "contextWindow": 262144,
-        "maxTokens": 128000,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
         }
       },
       {
@@ -13225,8 +13708,8 @@
           "cacheRead": 0.0015,
           "cacheWrite": 0
         },
-        "contextWindow": 1048576,
-        "maxTokens": 65536,
+        "contextWindow": 524288,
+        "maxTokens": 471859,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -13241,40 +13724,6 @@
               "jpegQuality": 80
             }
           }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "tencent/hy4-preview",
-        "name": "Tencent: Hy4 preview",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": "none",
-          "minimal": null,
-          "low": "low",
-          "medium": null,
-          "high": "high",
-          "xhigh": null,
-          "max": null
-        },
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cacheRead": 0.042,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
         }
       },
       {
@@ -13299,13 +13748,103 @@
           "image"
         ],
         "cost": {
-          "input": 1,
-          "output": 4.05,
-          "cacheRead": 0.17,
+          "input": 1.2,
+          "output": 5,
+          "cacheRead": 0.27,
           "cacheWrite": 0
         },
-        "contextWindow": 524288,
-        "maxTokens": 471859,
+        "contextWindow": 1048576,
+        "maxTokens": 262144,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "thinkingmachines/inkling-2-mini",
+        "name": "Thinking Machines: Inkling 2 Mini",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": "minimal",
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.0241,
+          "output": 0.0965,
+          "cacheRead": 0.011399,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 65536,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "thinkingmachines/inkling-2-mini:tee",
+        "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": "minimal",
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.0241,
+          "output": 0.0965,
+          "cacheRead": 0.011399,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "maxTokens": 65536,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -13495,116 +14034,8 @@
       },
       {
         "type": "chat",
-        "id": "unbiased/pareto-26.10",
-        "name": "Pareto 26.10",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.8,
-          "output": 3.2,
-          "cacheRead": 0.03,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "unbiased/pareto-26.10-preview",
-        "name": "Pareto 26.10 Preview",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.8,
-          "output": 3.2,
-          "cacheRead": 0.03,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 131072,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "unbiased/pareto-26.9",
-        "name": "Pareto 26.9",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 2.5,
-          "output": 7.5,
-          "cacheRead": 0.25,
-          "cacheWrite": 0
-        },
-        "contextWindow": 262144,
-        "maxTokens": 131072,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "chat",
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -13622,9 +14053,43 @@
           "text"
         ],
         "cost": {
-          "input": 0.05,
-          "output": 0.2,
-          "cacheRead": 0.005,
+          "input": 0.01,
+          "output": 0.04,
+          "cacheRead": 0.001,
+          "cacheWrite": 0
+        },
+        "contextWindow": 524288,
+        "maxTokens": 131072,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
+        "id": "upstage/solar-pro-4-contributor",
+        "name": "Upstage: Solar Pro 4 Contributor",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": "none",
+          "minimal": "minimal",
+          "low": "low",
+          "medium": "medium",
+          "high": "high",
+          "xhigh": "xhigh",
+          "max": "max"
+        },
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0.09,
+          "output": 0.36,
+          "cacheRead": 0.018,
           "cacheWrite": 0
         },
         "contextWindow": 524288,
@@ -14105,13 +14570,49 @@
           "image"
         ],
         "cost": {
-          "input": 0.1,
+          "input": 0.14,
           "output": 0.28,
           "cacheRead": 0.0028,
           "cacheWrite": 0
         },
-        "contextWindow": 65536,
-        "maxTokens": 58982,
+        "contextWindow": 1000000,
+        "maxTokens": 131072,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "xiaomi/mimo-v2.6-flash-mopd",
+        "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.5,
+          "output": 1,
+          "cacheRead": 0.05,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 32768,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14237,13 +14738,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.13,
-          "output": 0.85,
-          "cacheRead": 0.025,
+          "input": 0.14,
+          "output": 0.86,
+          "cacheRead": 0,
           "cacheWrite": 0
         },
         "contextWindow": 131072,
-        "maxTokens": 98304,
+        "maxTokens": 117964,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14298,13 +14799,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.43,
-          "output": 1.75,
-          "cacheRead": 0.08,
+          "input": 0.5,
+          "output": 2,
+          "cacheRead": 0.1,
           "cacheWrite": 0
         },
-        "contextWindow": 198000,
-        "maxTokens": 16384,
+        "contextWindow": 202752,
+        "maxTokens": 131072,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14364,8 +14865,8 @@
           "cacheRead": 0.08,
           "cacheWrite": 0
         },
-        "contextWindow": 198000,
-        "maxTokens": 16384,
+        "contextWindow": 202752,
+        "maxTokens": 131072,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14459,9 +14960,34 @@
           "text"
         ],
         "cost": {
-          "input": 0.9,
-          "output": 2.9,
-          "cacheRead": 0.09,
+          "input": 0.94,
+          "output": 2.95,
+          "cacheRead": 0.17014,
+          "cacheWrite": 0
+        },
+        "contextWindow": 202752,
+        "maxTokens": 65535,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
+        "id": "z-ai/glm-5.1:tee",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0.94,
+          "output": 2.95,
+          "cacheRead": 0.17014,
           "cacheWrite": 0
         },
         "contextWindow": 202752,
@@ -14493,47 +15019,13 @@
           "text"
         ],
         "cost": {
-          "input": 0.007,
-          "output": 6.8,
-          "cacheRead": 0.006,
+          "input": 0.0069,
+          "output": 2.61,
+          "cacheRead": 0.13,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 943718,
-        "compat": {
-          "thinkingFormat": "openrouter",
-          "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
-        }
-      },
-      {
-        "type": "chat",
-        "id": "z-ai/glm-5.2:batch",
-        "name": "Z.ai: GLM 5.2 (batch)",
-        "api": "openai-completions",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "provider": "openrouter",
-        "reasoning": true,
-        "thinkingLevelMap": {
-          "off": "none",
-          "minimal": null,
-          "low": null,
-          "medium": null,
-          "high": "high",
-          "xhigh": "xhigh",
-          "max": null
-        },
-        "input": [
-          "text"
-        ],
-        "cost": {
-          "input": 0.322,
-          "output": 0.989,
-          "cacheRead": 0.109,
-          "cacheWrite": 0
-        },
-        "contextWindow": 1048576,
-        "maxTokens": 943718,
+        "maxTokens": 131072,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14561,7 +15053,7 @@
           "text"
         ],
         "cost": {
-          "input": 0.0699,
+          "input": 0.0697,
           "output": 1.4,
           "cacheRead": 0.0689,
           "cacheWrite": 0
@@ -14596,13 +15088,13 @@
           "image"
         ],
         "cost": {
-          "input": 0.0356,
-          "output": 0.0815,
-          "cacheRead": 0.03,
+          "input": 0.042,
+          "output": 0.184,
+          "cacheRead": 0.041,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
-        "maxTokens": 131072,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14648,6 +15140,51 @@
         },
         "contextWindow": 1048575,
         "maxTokens": 943717,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
+        "id": "z-ai/glm-5.3-flash:tee",
+        "name": "Z.ai: GLM 5.3 Flash (TEE)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.08,
+          "output": 0.5,
+          "cacheRead": 0.012,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
@@ -14824,6 +15361,51 @@
       },
       {
         "type": "chat",
+        "id": "z-ai/glm-5.4",
+        "name": "Z.ai: GLM 5.4",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 1.2,
+          "output": 4,
+          "cacheRead": 0.22,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "chat",
         "id": "z-ai/glm-5v-turbo",
         "name": "Z.ai: GLM 5V Turbo",
         "api": "openai-completions",
@@ -14860,350 +15442,9 @@
       },
       {
         "type": "image",
-        "id": "black-forest-labs/flux-3-image",
-        "name": "Black Forest Labs: FLUX 3 Image",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "black-forest-labs/flux-3-image-klein",
-        "name": "Black Forest Labs: FLUX 3 Image Klein",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "black-forest-labs/flux.2-flex",
-        "name": "Black Forest Labs: FLUX.2 Flex",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "black-forest-labs/flux.2-klein-4b",
-        "name": "Black Forest Labs: FLUX.2 Klein 4B",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "black-forest-labs/flux.2-max",
-        "name": "Black Forest Labs: FLUX.2 Max",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "black-forest-labs/flux.2-pro",
-        "name": "Black Forest Labs: FLUX.2 Pro",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "bytedance-seed/seedream-4.5",
-        "name": "ByteDance Seed: Seedream 4.5",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "image",
-          "text"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "bytedance-seed/seedream-5-0-flash",
-        "name": "ByteDance Seed: Seedream 5.0 Flash",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "bytedance-seed/seedream-5-0-lite",
-        "name": "ByteDance Seed: Seedream 5.0 Lite",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "bytedance-seed/seedream-5-0-pro",
-        "name": "ByteDance Seed: Seedream 5.0 Pro",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "bytedance-seed/seedream-5-5",
-        "name": "ByteDance Seed: Seedream 5.5",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15218,7 +15459,8 @@
           "input": 0.3,
           "output": 2.5,
           "cacheRead": 0.03,
-          "cacheWrite": 0.083333
+          "cacheWrite": 0.083333,
+          "imageOutput": 30
         },
         "inputLimits": {
           "images": {
@@ -15235,7 +15477,7 @@
         "type": "image",
         "id": "google/gemini-3-pro-image",
         "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15250,7 +15492,8 @@
           "input": 2,
           "output": 12,
           "cacheRead": 0.2,
-          "cacheWrite": 0.375
+          "cacheWrite": 0.375,
+          "imageOutput": 120
         },
         "inputLimits": {
           "images": {
@@ -15267,7 +15510,7 @@
         "type": "image",
         "id": "google/gemini-3-pro-image-preview",
         "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15282,7 +15525,8 @@
           "input": 2,
           "output": 12,
           "cacheRead": 0.2,
-          "cacheWrite": 0.375
+          "cacheWrite": 0.375,
+          "imageOutput": 120
         },
         "inputLimits": {
           "images": {
@@ -15299,7 +15543,7 @@
         "type": "image",
         "id": "google/gemini-3.1-flash-image",
         "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15314,7 +15558,8 @@
           "input": 0.5,
           "output": 3,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 60
         },
         "inputLimits": {
           "images": {
@@ -15331,7 +15576,7 @@
         "type": "image",
         "id": "google/gemini-3.1-flash-image-preview",
         "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15346,7 +15591,8 @@
           "input": 0.5,
           "output": 3,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 60
         },
         "inputLimits": {
           "images": {
@@ -15363,7 +15609,7 @@
         "type": "image",
         "id": "google/gemini-3.1-flash-lite-image",
         "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15378,7 +15624,41 @@
           "input": 0.25,
           "output": 1.5,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 30
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "google/gemini-3.1-flash-lite-image:batch",
+        "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+        "api": "openrouter-chat-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "image",
+          "text"
+        ],
+        "cost": {
+          "input": 0.125,
+          "output": 0.75,
+          "cacheRead": 0.0125,
+          "cacheWrite": 0,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -15395,7 +15675,7 @@
         "type": "image",
         "id": "google/gemini-nano-banana-2.1",
         "name": "Google: Nano Banana 2.1",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15410,7 +15690,8 @@
           "input": 1.5,
           "output": 7.5,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 30
         },
         "inputLimits": {
           "images": {
@@ -15425,412 +15706,9 @@
       },
       {
         "type": "image",
-        "id": "krea/k3-edit",
-        "name": "Krea: K3 Edit",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "krea/krea-2-large",
-        "name": "Krea: Krea 2 Large",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "krea/krea-2-medium",
-        "name": "Krea: Krea 2 Medium",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "krea/krea-2-medium-turbo",
-        "name": "Krea: Krea 2 Medium Turbo",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "meta/muse-image",
-        "name": "Meta: Muse Image",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.5",
-        "name": "Microsoft AI: MAI-Image-2.5",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 5,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.5-pro",
-        "name": "Microsoft AI: MAI-Image-2.5 Pro",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 5,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.6",
-        "name": "Microsoft AI: MAI-Image-2.6",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 5,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.6-flash",
-        "name": "Microsoft AI: MAI-Image-2.6 Flash",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 1.75,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.7",
-        "name": "Microsoft AI: MAI-Image-2.7",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 5,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "microsoft/mai-image-2.7-flash",
-        "name": "Microsoft AI: MAI-Image-2.7 Flash",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 1.75,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "minimax/minimax-h3-image",
-        "name": "MiniMax: MiniMax H3 Image",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 2.3,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "minimax/minimax-h3-image-highspeed",
-        "name": "MiniMax: MiniMax H3 Image Highspeed",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 2.3,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "openai/gpt-5-image",
-        "name": "OpenAI: GPT-5 Image",
-        "api": "openrouter-images",
+        "id": "google/gemini-nano-banana-2.1:batch",
+        "name": "Google: Nano Banana 2.1 (batch)",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15842,10 +15720,11 @@
           "text"
         ],
         "cost": {
-          "input": 10,
-          "output": 10,
-          "cacheRead": 1.25,
-          "cacheWrite": 0
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
+          "cacheWrite": 0,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -15860,9 +15739,9 @@
       },
       {
         "type": "image",
-        "id": "openai/gpt-5-image-mini",
-        "name": "OpenAI: GPT-5 Image Mini",
-        "api": "openrouter-images",
+        "id": "google/gemini-nano-banana-3",
+        "name": "Google: Nano Banana 3",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15874,10 +15753,11 @@
           "text"
         ],
         "cost": {
-          "input": 2.5,
-          "output": 2,
-          "cacheRead": 0.25,
-          "cacheWrite": 0
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 30
         },
         "inputLimits": {
           "images": {
@@ -15894,7 +15774,7 @@
         "type": "image",
         "id": "openai/gpt-5.4-image-2",
         "name": "OpenAI: GPT-5.4 Image 2",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15909,7 +15789,8 @@
           "input": 8,
           "output": 15,
           "cacheRead": 2,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 30
         },
         "inputLimits": {
           "images": {
@@ -15924,9 +15805,9 @@
       },
       {
         "type": "image",
-        "id": "openai/gpt-image-1",
-        "name": "OpenAI: GPT Image 1",
-        "api": "openrouter-images",
+        "id": "openai/gpt-image-2.5-flare:batch",
+        "name": "OpenAI: GPT Image 2.5 Flare (batch)",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15937,10 +15818,11 @@
           "image"
         ],
         "cost": {
-          "input": 10,
-          "output": 10,
-          "cacheRead": 1.25,
-          "cacheWrite": 0
+          "input": 4,
+          "output": 4,
+          "cacheRead": 1,
+          "cacheWrite": 4,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -15955,9 +15837,9 @@
       },
       {
         "type": "image",
-        "id": "openai/gpt-image-1-mini",
-        "name": "OpenAI: GPT Image 1 Mini",
-        "api": "openrouter-images",
+        "id": "openai/gpt-image-2.5-sunburst:batch",
+        "name": "OpenAI: GPT Image 2.5 Sunburst (batch)",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15968,10 +15850,11 @@
           "image"
         ],
         "cost": {
-          "input": 2.5,
-          "output": 2.5,
-          "cacheRead": 0.25,
-          "cacheWrite": 0
+          "input": 4,
+          "output": 4,
+          "cacheRead": 1,
+          "cacheWrite": 4,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -15986,9 +15869,9 @@
       },
       {
         "type": "image",
-        "id": "openai/gpt-image-2",
-        "name": "OpenAI: GPT Image 2",
-        "api": "openrouter-images",
+        "id": "openai/gpt-image-2.6-flare:batch",
+        "name": "OpenAI: GPT Image 2.6 Flare (batch)",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -15999,10 +15882,11 @@
           "image"
         ],
         "cost": {
-          "input": 8,
-          "output": 8,
-          "cacheRead": 2,
-          "cacheWrite": 0
+          "input": 4,
+          "output": 4,
+          "cacheRead": 1,
+          "cacheWrite": 5,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -16017,9 +15901,9 @@
       },
       {
         "type": "image",
-        "id": "openai/gpt-image-2.5-flare",
-        "name": "OpenAI: GPT Image 2.5 Flare",
-        "api": "openrouter-images",
+        "id": "openai/gpt-image-2.6-sunburst:batch",
+        "name": "OpenAI: GPT Image 2.6 Sunburst (batch)",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -16030,103 +15914,11 @@
           "image"
         ],
         "cost": {
-          "input": 8,
-          "output": 8,
-          "cacheRead": 2,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "openai/gpt-image-2.5-sunburst",
-        "name": "OpenAI: GPT Image 2.5 Sunburst",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 8,
-          "output": 8,
-          "cacheRead": 2,
-          "cacheWrite": 0
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "openai/gpt-image-2.6-flare",
-        "name": "OpenAI: GPT Image 2.6 Flare",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 8,
-          "output": 8,
-          "cacheRead": 2,
-          "cacheWrite": 10
-        },
-        "inputLimits": {
-          "images": {
-            "resize": {
-              "maxWidth": 2000,
-              "maxHeight": 2000,
-              "maxBytes": 4718592,
-              "jpegQuality": 80
-            }
-          }
-        }
-      },
-      {
-        "type": "image",
-        "id": "openai/gpt-image-2.6-sunburst",
-        "name": "OpenAI: GPT Image 2.6 Sunburst",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 8,
-          "output": 8,
-          "cacheRead": 2,
-          "cacheWrite": 10
+          "input": 4,
+          "output": 4,
+          "cacheRead": 1,
+          "cacheWrite": 5,
+          "imageOutput": 15
         },
         "inputLimits": {
           "images": {
@@ -16143,7 +15935,7 @@
         "type": "image",
         "id": "openrouter/auto",
         "name": "Auto Router",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -16175,7 +15967,7 @@
         "type": "image",
         "id": "openrouter/auto-beta",
         "name": "Auto Router (Beta)",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -16207,7 +15999,7 @@
         "type": "image",
         "id": "openrouter/auto-code",
         "name": "Auto Code",
-        "api": "openrouter-images",
+        "api": "openrouter-chat-images",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
@@ -16223,6 +16015,934 @@
           "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "x-ai/grok-imagine-image-2.0:batch",
+        "name": "xAI: Grok Imagine Image 2.0 (batch)",
+        "api": "openrouter-chat-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux-3-1-image",
+        "name": "Black Forest Labs: FLUX 3.1 Image",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 1.796407
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux-3-image",
+        "name": "Black Forest Labs: FLUX 3 Image",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 9.820359
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux-3-image-klein",
+        "name": "Black Forest Labs: FLUX 3 Image Klein",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 1.916168
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux.2-flex",
+        "name": "Black Forest Labs: FLUX.2 Flex",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 14.648438
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux.2-klein-4b",
+        "name": "Black Forest Labs: FLUX.2 Klein 4B",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 3.417969
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux.2-max",
+        "name": "Black Forest Labs: FLUX.2 Max",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 17.089844
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "black-forest-labs/flux.2-pro",
+        "name": "Black Forest Labs: FLUX.2 Pro",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 7.324219
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "bytedance-seed/seedream-4.5",
+        "name": "ByteDance Seed: Seedream 4.5",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "bytedance-seed/seedream-5-0-flash",
+        "name": "ByteDance Seed: Seedream 5.0 Flash",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 4.311377
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "bytedance-seed/seedream-5-0-lite",
+        "name": "ByteDance Seed: Seedream 5.0 Lite",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 8.383234
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "bytedance-seed/seedream-5-0-pro",
+        "name": "ByteDance Seed: Seedream 5.0 Pro",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 10.778443
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "bytedance-seed/seedream-5-5",
+        "name": "ByteDance Seed: Seedream 5.5",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 4.790419
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "krea/k3-edit",
+        "name": "Krea: K3 Edit",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 14.371257
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "krea/krea-2-large",
+        "name": "Krea: Krea 2 Large",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 14.371257
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "krea/krea-2-medium",
+        "name": "Krea: Krea 2 Medium",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 7.185629
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "krea/krea-2-medium-turbo",
+        "name": "Krea: Krea 2 Medium Turbo",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 3.592814
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "meta/muse-image",
+        "name": "Meta: Muse Image",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 2.39521
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "microsoft/mai-image-2.6",
+        "name": "Microsoft AI: MAI-Image-2.6",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 5,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 38
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "microsoft/mai-image-2.6-flash",
+        "name": "Microsoft AI: MAI-Image-2.6 Flash",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 1.75,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 19
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "microsoft/mai-image-2.7",
+        "name": "Microsoft AI: MAI-Image-2.7",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 5,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 34
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "microsoft/mai-image-2.7-flash",
+        "name": "Microsoft AI: MAI-Image-2.7 Flash",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 1.75,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 10
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "minimax/minimax-h3-image",
+        "name": "MiniMax: MiniMax H3 Image",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 2.3,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 3.8
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "minimax/minimax-h3-image-highspeed",
+        "name": "MiniMax: MiniMax H3 Image Highspeed",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 2.3,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 7.6
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "openai/gpt-image-2",
+        "name": "OpenAI: GPT Image 2",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 8,
+          "cacheRead": 2,
+          "cacheWrite": 0,
+          "imageOutput": 30
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "openai/gpt-image-2.5-flare",
+        "name": "OpenAI: GPT Image 2.5 Flare",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 8,
+          "cacheRead": 2,
+          "cacheWrite": 0,
+          "imageOutput": 30
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "openai/gpt-image-2.5-sunburst",
+        "name": "OpenAI: GPT Image 2.5 Sunburst",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 8,
+          "cacheRead": 2,
+          "cacheWrite": 0,
+          "imageOutput": 30
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "openai/gpt-image-2.6-flare",
+        "name": "OpenAI: GPT Image 2.6 Flare",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 8,
+          "cacheRead": 2,
+          "cacheWrite": 10,
+          "imageOutput": 30
+        },
+        "inputLimits": {
+          "images": {
+            "resize": {
+              "maxWidth": 2000,
+              "maxHeight": 2000,
+              "maxBytes": 4718592,
+              "jpegQuality": 80
+            }
+          }
+        }
+      },
+      {
+        "type": "image",
+        "id": "openai/gpt-image-2.6-sunburst",
+        "name": "OpenAI: GPT Image 2.6 Sunburst",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 8,
+          "output": 8,
+          "cacheRead": 2,
+          "cacheWrite": 10,
+          "imageOutput": 30
         },
         "inputLimits": {
           "images": {
@@ -16253,7 +16973,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 11.017964
         },
         "inputLimits": {
           "images": {
@@ -16284,7 +17005,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 4.407186
         },
         "inputLimits": {
           "images": {
@@ -16315,7 +17037,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 7.185629
         },
         "inputLimits": {
           "images": {
@@ -16346,7 +17069,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
         },
         "inputLimits": {
           "images": {
@@ -16357,6 +17081,27 @@
               "jpegQuality": 80
             }
           }
+        }
+      },
+      {
+        "type": "image",
+        "id": "recraft/recraft-v2",
+        "name": "Recraft: Recraft V2",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 5.269461
         }
       },
       {
@@ -16377,7 +17122,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
         },
         "inputLimits": {
           "images": {
@@ -16408,7 +17154,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
         },
         "inputLimits": {
           "images": {
@@ -16439,7 +17186,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 59.88024
         },
         "inputLimits": {
           "images": {
@@ -16470,7 +17218,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 71.856287
         },
         "inputLimits": {
           "images": {
@@ -16501,7 +17250,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 8.383234
         },
         "inputLimits": {
           "images": {
@@ -16532,7 +17282,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 23.952096
         },
         "inputLimits": {
           "images": {
@@ -16563,7 +17314,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 28.742515
         },
         "inputLimits": {
           "images": {
@@ -16594,7 +17346,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 11.976048
         },
         "inputLimits": {
           "images": {
@@ -16625,7 +17378,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 19.161677
         },
         "inputLimits": {
           "images": {
@@ -16656,7 +17410,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 8.383234
         },
         "inputLimits": {
           "images": {
@@ -16686,7 +17441,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 1.676647
         }
       },
       {
@@ -16706,27 +17462,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
-        }
-      },
-      {
-        "type": "image",
-        "id": "recraft/recraft-v4.1-flash-v2:free",
-        "name": "Recraft: Recraft V4.1 Flash V2 (free)",
-        "api": "openrouter-images",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ],
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 1.676647
         }
       },
       {
@@ -16747,7 +17484,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 50.299401
         },
         "inputLimits": {
           "images": {
@@ -16778,7 +17516,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 71.856287
         },
         "inputLimits": {
           "images": {
@@ -16809,7 +17548,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 8.383234
         },
         "inputLimits": {
           "images": {
@@ -16840,7 +17580,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 50.299401
         },
         "inputLimits": {
           "images": {
@@ -16871,7 +17612,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 19.161677
         },
         "inputLimits": {
           "images": {
@@ -16902,7 +17644,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 4.790419
         },
         "inputLimits": {
           "images": {
@@ -16933,7 +17676,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 35.928144
         },
         "inputLimits": {
           "images": {
@@ -16964,7 +17708,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 4.550898
         },
         "inputLimits": {
           "images": {
@@ -16995,7 +17740,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 31.137725
         },
         "inputLimits": {
           "images": {
@@ -17026,7 +17772,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 31.137725
         },
         "inputLimits": {
           "images": {
@@ -17057,7 +17804,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 1.6
         },
         "inputLimits": {
           "images": {
@@ -17087,7 +17835,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 1.6
         }
       },
       {
@@ -17108,7 +17857,8 @@
           "input": 0,
           "output": 0,
           "cacheRead": 0,
-          "cacheWrite": 0
+          "cacheWrite": 0,
+          "imageOutput": 9.580838
         },
         "inputLimits": {
           "images": {
@@ -17192,6 +17942,29 @@
       },
       {
         "type": "classifier",
+        "id": "~perplexity/pplx-decider-flash-latest:free",
+        "name": "Perplexity: Decider Flash Latest (free)",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
         "id": "~perplexity/pplx-decider-latest",
         "name": "Perplexity: Decider Latest",
         "api": "typesafe-system-one",
@@ -17203,6 +17976,29 @@
         ],
         "cost": {
           "input": 0.02,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
+        "id": "~perplexity/pplx-decider-latest:free",
+        "name": "Perplexity: Decider Latest (free)",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
           "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0
@@ -17238,6 +18034,51 @@
       },
       {
         "type": "classifier",
+        "id": "antdigital/lingdt-decision-fast-1.0:free",
+        "name": "Ant Digital: LingDT Decision Fast 1.0 (free)",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 32768,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
+        "id": "baseten/bison-1",
+        "name": "Baseten: Bison 1",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.1,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 135168,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
         "id": "baseten/elephant-1",
         "name": "Baseten: Elephant 1",
         "api": "typesafe-system-one",
@@ -17254,6 +18095,29 @@
           "cacheWrite": 0
         },
         "contextWindow": 16384,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
+        "id": "baseten/groundhog-1",
+        "name": "Baseten: Groundhog 1",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.035,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 131072,
         "compat": {
           "imageInput": "state-image-urls",
           "sendImageOptInHeader": false
@@ -17353,6 +18217,29 @@
       },
       {
         "type": "classifier",
+        "id": "cloudflare/clef-2",
+        "name": "Cloudflare: Clef 2",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.24,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 65536,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
+      },
+      {
+        "type": "classifier",
         "id": "cloudflare/clef-flash",
         "name": "Cloudflare: Clef Flash",
         "api": "typesafe-system-one",
@@ -17432,7 +18319,7 @@
           "image"
         ],
         "cost": {
-          "input": 0.07,
+          "input": 0.14,
           "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0
@@ -17455,7 +18342,7 @@
           "image"
         ],
         "cost": {
-          "input": 0.042,
+          "input": 0.09,
           "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0
@@ -17490,29 +18377,6 @@
       },
       {
         "type": "classifier",
-        "id": "liquid/d1",
-        "name": "LiquidAI: d1",
-        "api": "typesafe-system-one",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.02,
-          "output": 0,
-          "cacheRead": 0.02,
-          "cacheWrite": 0
-        },
-        "contextWindow": 65536,
-        "compat": {
-          "imageInput": "state-image-urls",
-          "sendImageOptInHeader": false
-        }
-      },
-      {
-        "type": "classifier",
         "id": "liquid/d1-ultra",
         "name": "LiquidAI: d1-ultra",
         "api": "typesafe-system-one",
@@ -17529,29 +18393,6 @@
           "cacheWrite": 0
         },
         "contextWindow": 32768,
-        "compat": {
-          "imageInput": "state-image-urls",
-          "sendImageOptInHeader": false
-        }
-      },
-      {
-        "type": "classifier",
-        "id": "liquid/d1.1",
-        "name": "LiquidAI: d1.1",
-        "api": "typesafe-system-one",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.02,
-          "output": 0,
-          "cacheRead": 0.02,
-          "cacheWrite": 0
-        },
-        "contextWindow": 65536,
         "compat": {
           "imageInput": "state-image-urls",
           "sendImageOptInHeader": false
@@ -17582,8 +18423,8 @@
       },
       {
         "type": "classifier",
-        "id": "liquid/d1.2-ultra",
-        "name": "LiquidAI: d1.2-ultra",
+        "id": "liquid/d1.3-ultra",
+        "name": "LiquidAI: d1.3-ultra",
         "api": "typesafe-system-one",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
@@ -18124,8 +18965,42 @@
       },
       {
         "type": "chat",
-        "id": "radixark/daisyrose-27b",
-        "name": "RadixArk: DaisyRose 27B",
+        "id": "~z-ai/glm-latest:free",
+        "name": "Z.ai: GLM Latest (free)",
+        "api": "openai-completions",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "provider": "openrouter",
+        "reasoning": true,
+        "thinkingLevelMap": {
+          "off": null,
+          "minimal": null,
+          "low": "low",
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
+        },
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
+        "compat": {
+          "thinkingFormat": "openrouter",
+          "supportsStrictMode": true,
+          "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "chat",
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
@@ -18134,27 +19009,28 @@
           "off": "none",
           "minimal": null,
           "low": "low",
-          "medium": "medium",
-          "high": null,
-          "xhigh": "xhigh",
-          "max": null
+          "medium": null,
+          "high": "high",
+          "xhigh": null,
+          "max": "max"
         },
         "input": [
           "text",
           "image"
         ],
         "cost": {
-          "input": 0.15,
-          "output": 1.875,
-          "cacheRead": 0.0375,
+          "input": 0.018,
+          "output": 0.3,
+          "cacheRead": 0.0045,
           "cacheWrite": 0
         },
-        "contextWindow": 262144,
-        "maxTokens": 235929,
+        "contextWindow": 1048576,
+        "maxTokens": 943718,
         "compat": {
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
-          "sendSessionAffinityHeaders": true
+          "sendSessionAffinityHeaders": true,
+          "requiresReasoningContentOnAssistantMessages": true
         },
         "inputLimits": {
           "images": {
@@ -18169,29 +19045,28 @@
       },
       {
         "type": "chat",
-        "id": "thinkingmachines/inkling-2-mini",
-        "name": "Thinking Machines: Inkling 2 Mini",
+        "id": "z-ai/glm-5.3:free",
+        "name": "Z.ai: GLM 5.3 (free)",
         "api": "openai-completions",
         "baseUrl": "https://openrouter.ai/api/v1",
         "provider": "openrouter",
         "reasoning": true,
         "thinkingLevelMap": {
-          "off": "none",
-          "minimal": "minimal",
+          "off": null,
+          "minimal": null,
           "low": "low",
-          "medium": "medium",
+          "medium": null,
           "high": "high",
           "xhigh": null,
           "max": "max"
         },
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
-          "cacheRead": 0.015,
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
           "cacheWrite": 0
         },
         "contextWindow": 1048576,
@@ -18200,6 +19075,27 @@
           "thinkingFormat": "openrouter",
           "supportsStrictMode": true,
           "sendSessionAffinityHeaders": true
+        }
+      },
+      {
+        "type": "image",
+        "id": "recraft/remove-background",
+        "name": "Recraft: Remove Background",
+        "api": "openrouter-images",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "image"
+        ],
+        "output": [
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "imageOutput": 2.39521
         },
         "inputLimits": {
           "images": {
@@ -18214,40 +19110,16 @@
       },
       {
         "type": "classifier",
-        "id": "baseten/bison-1",
-        "name": "Baseten: Bison 1",
+        "id": "morph/prism",
+        "name": "Morph: Prism",
         "api": "typesafe-system-one",
         "provider": "openrouter",
         "baseUrl": "https://openrouter.ai/api/v1",
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "cost": {
-          "input": 0.1,
-          "output": 0,
-          "cacheRead": 0,
-          "cacheWrite": 0
-        },
-        "contextWindow": 32768,
-        "compat": {
-          "imageInput": "state-image-urls",
-          "sendImageOptInHeader": false
-        }
-      },
-      {
-        "type": "classifier",
-        "id": "baseten/groundhog-1",
-        "name": "Baseten: Groundhog 1",
-        "api": "typesafe-system-one",
-        "provider": "openrouter",
-        "baseUrl": "https://openrouter.ai/api/v1",
-        "input": [
-          "text",
-          "image"
-        ],
-        "cost": {
-          "input": 0.035,
+          "input": 0.042,
           "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0
@@ -18257,8 +19129,31 @@
           "imageInput": "state-image-urls",
           "sendImageOptInHeader": false
         }
+      },
+      {
+        "type": "classifier",
+        "id": "nace-ai/drex-max-v2",
+        "name": "Nace.AI: Drex Max v2",
+        "api": "typesafe-system-one",
+        "provider": "openrouter",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0.06,
+          "output": 0,
+          "cacheRead": 0.06,
+          "cacheWrite": 0
+        },
+        "contextWindow": 262144,
+        "compat": {
+          "imageInput": "state-image-urls",
+          "sendImageOptInHeader": false
+        }
       }
     ],
-    "checkedAt": 1795597369884
+    "checkedAt": 1797330355563
   }
 }
